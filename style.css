@@ -1,0 +1,103 @@
+:root{
+    --bleu: rgb(0,75,205);
+}
+
+body {
+    background: var(--bleu);
+    margin: 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: large;    
+    color: white;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+::selection {
+    background: lightyellow;
+    color: black;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+nav {
+    text-align: right;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.3), rgba(0,0,0,0));
+    padding: 0.5rem 0;
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    a {
+        translate: 100px 0;
+        font-family: scratched;
+        display: inline-block;
+        text-transform: uppercase;
+        font-size: 1.5rem;
+        transition: 1s;
+        padding-right: 0.5rem;
+    }
+}
+
+nav:hover {
+    a {
+        transition: translate 1s;
+        translate: none;
+    }
+}
+
+main {
+    border: white 2px dashed;
+    margin: 5rem 10%;
+    padding: 0.5rem;
+}
+
+footer {
+    border: white 2px solid;
+    position: sticky;
+    bottom: 0;
+    right: 0;
+    margin-left: auto;
+    max-width: 300px;
+    background: var(--bleu);
+    box-shadow: 0px 0 20px 5px rgb(0, 51, 140);
+    font-size:smaller;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: scratched;
+}
+
+sep {
+    display: block;
+    border-bottom: 1px solid white;
+}
+
+inverse {
+    background: white;
+    color: var(--bleu);
+    display: block;
+    a {
+        background: white;
+        color: var(--bleu);
+        text-decoration: none;
+    }
+}
+
+@font-face {
+    /* PWScratchedfont: Peax Webdesign */
+    /* From https://www.1001fonts.com/pwscratchedfont-font.html */
+    font-family: scratched;
+    src: url("fonts/PWScratchedfont.ttf") format("opentype");
+}
+
+@font-face {
+    /* Archistico Font: Archistico */
+    /* From https://www.1001fonts.com/archistico-font.html */
+    font-family: Archistico;
+    src: url("fonts/Archistico_Simple.ttf") format("opentype");
+}
